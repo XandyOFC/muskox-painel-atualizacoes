@@ -1,8 +1,8 @@
 {
-  "versao": 47,
-  "notas": "Contraste dos widgets: cards escuros definidos e texto secundário legível",
-  "arquivo": "pacote-v47.json",
-  "sha256": "b91b8952a73a52a4b9433f157e6f0dc08b24e903cf3f8ae925cd9f695168a64e",
-  "tamanho": 909475,
-  "publicadoEm": "2026-12-17T16:28:41.253Z"
+  "versao": 48,
+  "notas": "Faturamento: espaçamento maior entre clientes e filtro da fila fora do card",
+  "arquivo": "pacote-v48.json",
+  "sha256": "86eae409b8aa71a681faa5536665f1fa5fe88084a73071bb1273a88a95338081",
+  "tamanho": 909832,
+  "publicadoEm": "2026-12-17T16:34:17.436Z"
 }
