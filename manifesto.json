@@ -1,8 +1,8 @@
 {
-  "versao": 46,
-  "notas": "Troca de login do dono e do sócio em Configurações (com senha atual) e vários dispositivos ao mesmo tempo, com lista de sessões e encerrar por aparelho.",
-  "arquivo": "pacote-v46.json",
-  "sha256": "1db704840157e1300f28b00a7c4fbe8667618450f8baf26b927c22ad72aabe9c",
-  "tamanho": 908913,
-  "publicadoEm": "2026-12-17T16:21:21.580Z"
+  "versao": 47,
+  "notas": "47",
+  "arquivo": "pacote-v47.json",
+  "sha256": "b91b8952a73a52a4b9433f157e6f0dc08b24e903cf3f8ae925cd9f695168a64e",
+  "tamanho": 909475,
+  "publicadoEm": "2026-12-17T16:28:41.253Z"
 }
