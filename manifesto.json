@@ -1,8 +1,8 @@
 {
-  "versao": 55,
-  "notas": "Configurações do painel iguais às da prévia: Aparência, Exportar e relatório e Comprovantes no backup funcionando",
-  "arquivo": "pacote-v55.json",
-  "sha256": "b538f5702c08333cb696ab5e717c4d27d0f692f4f96c1c4318b4ed1b6b9c134b",
-  "tamanho": 913392,
-  "publicadoEm": "2026-12-17T17:03:18.924Z"
+  "versao": 56,
+  "notas": "6 melhorias da auditoria: suíte de testes revivida, excluir cliente guarda nome na fatura, aviso do saldo ao editar valor + próxima mensalidade, restaurar deste backup, checklist de configuração guiado e resumo semanal no sino",
+  "arquivo": "pacote-v56.json",
+  "sha256": "db7905b2e29ddd4484d76c1f0fe45602ae9349a90ca5b8c157efdd8b3d2a0c5a",
+  "tamanho": 919341,
+  "publicadoEm": "2026-12-17T17:42:40.110Z"
 }
