@@ -1,8 +1,8 @@
 {
-  "versao": 57,
-  "notas": "Monitoramento dos sistemas dos clientes, reajuste anual programado, indicações rastreadas e lembretes fiscais no sino e no fluxo projetado.",
-  "arquivo": "pacote-v57.json",
-  "sha256": "1d44c07584abc2d7f95f27bb2cd862be8691249f5d2c37729cf6710d508673ac",
-  "tamanho": 931206,
-  "publicadoEm": "2026-12-17T22:25:59.537Z"
+  "versao": 58,
+  "notas": "Fechamento automático mensal e anual: relatório do mês anterior na virada do mês e do ano anterior em janeiro (para entregar ao contador na declaração de imposto de renda), com aviso no sino e download em CSV, OFX ou imprimível em Lucros.",
+  "arquivo": "pacote-v58.json",
+  "sha256": "82087f03342a60f7a46a55e73fe1acc5ff280fea71f0cac06ed8b02cc24212b8",
+  "tamanho": 940088,
+  "publicadoEm": "2026-12-17T22:36:06.748Z"
 }
