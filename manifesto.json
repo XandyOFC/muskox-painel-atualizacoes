@@ -1,8 +1,8 @@
 {
-  "versao": 45,
-  "notas": "Nome de exibição trocado nas Configurações reflete na barra lateral na hora",
-  "arquivo": "pacote-v45.json",
-  "sha256": "aaee3f7e07fdae078e658ef0b4cc5a84773749a5f69f982be13a46beb97aa0be",
-  "tamanho": 905704,
-  "publicadoEm": "2026-12-17T16:17:30.161Z"
+  "versao": 46,
+  "notas": "Troca de login do dono e do sócio em Configurações (com senha atual) e vários dispositivos ao mesmo tempo, com lista de sessões e encerrar por aparelho.",
+  "arquivo": "pacote-v46.json",
+  "sha256": "1db704840157e1300f28b00a7c4fbe8667618450f8baf26b927c22ad72aabe9c",
+  "tamanho": 908913,
+  "publicadoEm": "2026-12-17T16:21:21.580Z"
 }
