@@ -1,8 +1,8 @@
 {
-  "versao": 50,
-  "notas": "Selos centralizados longe das bordas e widgets KPI 3% mais baixos",
-  "arquivo": "pacote-v50.json",
-  "sha256": "7976b7e42fc0a19378352d43dd2bbf2e7b08e61c08a4a55fc263c3e859f3ea7d",
-  "tamanho": 909667,
-  "publicadoEm": "2026-12-17T16:48:09.831Z"
+  "versao": 51,
+  "notas": "Selos centralizados, KPI 3% mais baixos e funil de leads reorganizado",
+  "arquivo": "pacote-v51.json",
+  "sha256": "52f5e493d50879127b937827bf609e0f5c0c125c391c8395a5afbbc235f713f2",
+  "tamanho": 909958,
+  "publicadoEm": "2026-12-17T16:48:48.955Z"
 }
