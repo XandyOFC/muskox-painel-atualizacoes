@@ -1,8 +1,8 @@
 {
-  "versao": 51,
-  "notas": "Selos centralizados, KPI 3% mais baixos e funil de leads reorganizado",
-  "arquivo": "pacote-v51.json",
-  "sha256": "52f5e493d50879127b937827bf609e0f5c0c125c391c8395a5afbbc235f713f2",
-  "tamanho": 909958,
-  "publicadoEm": "2026-12-17T16:48:48.955Z"
+  "versao": 52,
+  "notas": "Correções da auditoria: assinatura/histórico protegidos, fatura manual sem marca automática, permissões do sócio no export/auditoria/config, página pública e validações",
+  "arquivo": "pacote-v52.json",
+  "sha256": "6bdb6fa4f123a179ca8ffef446d752bfca8a9e99afc5db654c471ca563ff1a51",
+  "tamanho": 912290,
+  "publicadoEm": "2026-12-17T16:52:40.531Z"
 }
