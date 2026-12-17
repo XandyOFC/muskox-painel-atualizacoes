@@ -1,8 +1,8 @@
 {
-  "versao": 49,
-  "notas": "Painel v49: botão + da bolha removido",
-  "arquivo": "pacote-v49.json",
-  "sha256": "747f975ae764f9b0261b1e2ca5df0120df91534bc2f5356211dec6cb507c9431",
-  "tamanho": 909453,
-  "publicadoEm": "2026-12-17T16:43:28.181Z"
+  "versao": 50,
+  "notas": "Selos centralizados longe das bordas e widgets KPI 3% mais baixos",
+  "arquivo": "pacote-v50.json",
+  "sha256": "7976b7e42fc0a19378352d43dd2bbf2e7b08e61c08a4a55fc263c3e859f3ea7d",
+  "tamanho": 909667,
+  "publicadoEm": "2026-12-17T16:48:09.831Z"
 }
