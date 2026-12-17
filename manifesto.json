@@ -1,8 +1,8 @@
 {
-  "versao": 52,
-  "notas": "Correções da auditoria: assinatura/histórico protegidos, fatura manual sem marca automática, permissões do sócio no export/auditoria/config, página pública e validações",
-  "arquivo": "pacote-v52.json",
-  "sha256": "6bdb6fa4f123a179ca8ffef446d752bfca8a9e99afc5db654c471ca563ff1a51",
-  "tamanho": 912290,
-  "publicadoEm": "2026-12-17T16:52:40.531Z"
+  "versao": 53,
+  "notas": "Atualizador sem cache: verificação encontra versão recém-publicada na hora (correções da auditoria da v52 incluídas)",
+  "arquivo": "pacote-v53.json",
+  "sha256": "d5f4bf99ff1478f6b9410dbfcb4e5775cc76172b4a263a8bb0be274ff8549006",
+  "tamanho": 912414,
+  "publicadoEm": "2026-12-17T16:56:40.640Z"
 }
