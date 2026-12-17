@@ -1,8 +1,8 @@
 {
-  "versao": 48,
-  "notas": "Faturamento: espaçamento maior entre clientes e filtro da fila fora do card",
-  "arquivo": "pacote-v48.json",
-  "sha256": "86eae409b8aa71a681faa5536665f1fa5fe88084a73071bb1273a88a95338081",
-  "tamanho": 909832,
-  "publicadoEm": "2026-12-17T16:34:17.436Z"
+  "versao": 49,
+  "notas": "Painel v49: botão + da bolha removido",
+  "arquivo": "pacote-v49.json",
+  "sha256": "747f975ae764f9b0261b1e2ca5df0120df91534bc2f5356211dec6cb507c9431",
+  "tamanho": 909453,
+  "publicadoEm": "2026-12-17T16:43:28.181Z"
 }
