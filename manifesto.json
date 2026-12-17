@@ -1,8 +1,8 @@
 {
-  "versao": 44,
-  "notas": "v44: clicar seleciona, clicar de novo deseleciona (barras, meses, chips de filtro e rosca)",
-  "arquivo": "pacote-v44.json",
-  "sha256": "b2dd340f9cad83be1d755a145b1695fcaea2e7900d1d1d35655398b81ce6827e",
-  "tamanho": 905528,
-  "publicadoEm": "2026-12-17T07:14:09.440Z"
+  "versao": 45,
+  "notas": "Nome de exibição trocado nas Configurações reflete na barra lateral na hora",
+  "arquivo": "pacote-v45.json",
+  "sha256": "aaee3f7e07fdae078e658ef0b4cc5a84773749a5f69f982be13a46beb97aa0be",
+  "tamanho": 905704,
+  "publicadoEm": "2026-12-17T16:17:30.161Z"
 }
