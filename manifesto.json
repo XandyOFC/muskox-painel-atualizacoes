@@ -1,8 +1,8 @@
 {
-  "versao": 53,
-  "notas": "Atualizador sem cache: verificação encontra versão recém-publicada na hora (correções da auditoria da v52 incluídas)",
-  "arquivo": "pacote-v53.json",
-  "sha256": "d5f4bf99ff1478f6b9410dbfcb4e5775cc76172b4a263a8bb0be274ff8549006",
-  "tamanho": 912414,
-  "publicadoEm": "2026-12-17T16:56:40.640Z"
+  "versao": 54,
+  "notas": "Atualizador pela API do GitHub: versão nova aparece na hora, sem esperar cache (inclui correções da auditoria)",
+  "arquivo": "pacote-v54.json",
+  "sha256": "1d5ca4cd0ffdcd3fb5d817760ffaaf20215bb99a07f803b4bbd0383c3387806b",
+  "tamanho": 912542,
+  "publicadoEm": "2026-12-17T16:57:30.271Z"
 }
