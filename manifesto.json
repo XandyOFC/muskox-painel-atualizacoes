@@ -1,8 +1,8 @@
 {
-  "versao": 56,
-  "notas": "6 melhorias da auditoria: suíte de testes revivida, excluir cliente guarda nome na fatura, aviso do saldo ao editar valor + próxima mensalidade, restaurar deste backup, checklist de configuração guiado e resumo semanal no sino",
-  "arquivo": "pacote-v56.json",
-  "sha256": "db7905b2e29ddd4484d76c1f0fe45602ae9349a90ca5b8c157efdd8b3d2a0c5a",
-  "tamanho": 919341,
-  "publicadoEm": "2026-12-17T17:42:40.110Z"
+  "versao": 57,
+  "notas": "Monitoramento dos sistemas dos clientes, reajuste anual programado, indicações rastreadas e lembretes fiscais no sino e no fluxo projetado.",
+  "arquivo": "pacote-v57.json",
+  "sha256": "1d44c07584abc2d7f95f27bb2cd862be8691249f5d2c37729cf6710d508673ac",
+  "tamanho": 931206,
+  "publicadoEm": "2026-12-17T22:25:59.537Z"
 }
