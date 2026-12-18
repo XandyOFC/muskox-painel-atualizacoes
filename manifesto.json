@@ -1,8 +1,8 @@
 {
-  "versao": 59,
-  "notas": "Margem por cliente (horas registradas e lucro por cliente), documentos por cliente no backup, portal do cliente ampliado (contrato assinado para baixar e botão preciso de ajuda virando tarefa), moeda por cliente com conversão registrada e site com páginas por produto, SEO/Open Graph e reels BarberPro e Açougue embutidos.",
-  "arquivo": "pacote-v59.json",
-  "sha256": "c731b5feae592f6adf1f1aaf58bb9dd6f9e63a5f988e6614e550b7b983c4eb2d",
-  "tamanho": 3174500,
-  "publicadoEm": "2026-12-18T21:07:18.895Z"
+  "versao": 60,
+  "notas": "Site: as 10 melhorias (DM direta, casos reais, demos, diagnóstico, analytics local, domínio pronto, SEO local, performance, página AR e guias)",
+  "arquivo": "pacote-v60.json",
+  "sha256": "8ef1e244eb54c7a57523e6e5732357053b1b16f372c83b66527b154f9a581dad",
+  "tamanho": 3192417,
+  "publicadoEm": "2026-12-18T22:17:35.953Z"
 }
