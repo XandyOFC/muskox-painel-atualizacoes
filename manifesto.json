@@ -1,8 +1,8 @@
 {
-  "versao": 58,
-  "notas": "Fechamento automático mensal e anual: relatório do mês anterior na virada do mês e do ano anterior em janeiro (para entregar ao contador na declaração de imposto de renda), com aviso no sino e download em CSV, OFX ou imprimível em Lucros.",
-  "arquivo": "pacote-v58.json",
-  "sha256": "82087f03342a60f7a46a55e73fe1acc5ff280fea71f0cac06ed8b02cc24212b8",
-  "tamanho": 940088,
-  "publicadoEm": "2026-12-17T22:36:06.748Z"
+  "versao": 59,
+  "notas": "Margem por cliente (horas registradas e lucro por cliente), documentos por cliente no backup, portal do cliente ampliado (contrato assinado para baixar e botão preciso de ajuda virando tarefa), moeda por cliente com conversão registrada e site com páginas por produto, SEO/Open Graph e reels BarberPro e Açougue embutidos.",
+  "arquivo": "pacote-v59.json",
+  "sha256": "c731b5feae592f6adf1f1aaf58bb9dd6f9e63a5f988e6614e550b7b983c4eb2d",
+  "tamanho": 3174500,
+  "publicadoEm": "2026-12-18T21:07:18.895Z"
 }
