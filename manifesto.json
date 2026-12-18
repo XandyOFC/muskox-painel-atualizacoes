@@ -1,8 +1,8 @@
 {
-  "versao": 60,
-  "notas": "Site: as 10 melhorias (DM direta, casos reais, demos, diagnóstico, analytics local, domínio pronto, SEO local, performance, página AR e guias)",
-  "arquivo": "pacote-v60.json",
-  "sha256": "8ef1e244eb54c7a57523e6e5732357053b1b16f372c83b66527b154f9a581dad",
-  "tamanho": 3192417,
-  "publicadoEm": "2026-12-18T22:17:35.953Z"
+  "versao": 61,
+  "notas": "Site v61: redesign profissional — navegação por categorias, fundo tecnológico contido, cards uniformes e rodapé em colunas",
+  "arquivo": "pacote-v61.json",
+  "sha256": "daf9e311187e30558fa41b9363a9f685449b5d4f62ff9caeeac1aa6850d36325",
+  "tamanho": 3201210,
+  "publicadoEm": "2026-12-18T22:33:51.399Z"
 }
