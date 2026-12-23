@@ -1,8 +1,8 @@
 {
-  "versao": 61,
-  "notas": "Site v61: redesign profissional — navegação por categorias, fundo tecnológico contido, cards uniformes e rodapé em colunas",
-  "arquivo": "pacote-v61.json",
-  "sha256": "daf9e311187e30558fa41b9363a9f685449b5d4f62ff9caeeac1aa6850d36325",
-  "tamanho": 3201210,
-  "publicadoEm": "2026-12-18T22:33:51.399Z"
+  "versao": 64,
+  "notas": "Integrações: token com escopos para outra IA (Hark Pro) ler/criar/editar leads, clientes e tarefas, sem apagar e sem financeiro por padrão; auditoria com antes/depois.",
+  "arquivo": "pacote-v64.json",
+  "sha256": "5ab7eed3377fa3268d6597b5e1f6d912637d5dd624cbebaa6e8997084e480d4a",
+  "tamanho": 3267210,
+  "publicadoEm": "2026-12-23T07:14:17.407Z"
 }
